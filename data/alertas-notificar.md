@@ -1,6 +1,5 @@
-Alertas de 2026-11-30:
+Alertas de 2026-12-02:
 
-- **[alta] Dólar comercial (venda): -7,0% (semanal)** — Entre 23/11/2026 e 30/11/2026; limite configurado ±3%. Fonte: Banco Central do Brasil — SGS série 1. Conferido com o BCE: -7,3% no mesmo período (BCB -7,0%) — movimento confirmado por 2 fontes.
-- **[alta] Mudou a recomendação do dia** — "ADOTAR UMA ABORDAGEM COMERCIAL MAIS CAUTELOSA" → "MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO". Revise o plano comercial.
+- **[alta] Dólar comercial (venda): -4,9% (semanal)** — Entre 24/11/2026 e 01/12/2026; limite configurado ±3%. Fonte: Banco Central do Brasil — SGS série 1. Conferido com o BCE: -5,3% no mesmo período (BCB -4,9%) — movimento confirmado por 2 fontes.
 
 Recomendação do dia: MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO
