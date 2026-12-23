@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T17:15:28.248Z",
+ "gerado_em": "2026-12-23T02:14:51.822Z",
  "metodologia": {
   "versao": "0.3.1-experimental",
   "status": "HEURÍSTICO EXPERIMENTAL — pesos definidos por raciocínio econômico, NÃO calibrados com vendas da JR Agro. Não tem capacidade preditiva validada."
@@ -8,11 +8,11 @@
   "geral": {
    "nome": "Índice Geral de Oportunidade Comercial JR Agro",
    "suficiente": true,
-   "valor": 46,
+   "valor": 45,
    "classificacao": "Misto / neutro",
    "confianca": "baixa",
    "componentes": {
-    "agricola": 44,
+    "agricola": 43,
     "pecuaria": 49
    },
    "contraditorio": false,
@@ -28,7 +28,7 @@
      "id": "receita",
      "nome": "Receita esperada do produtor",
      "peso": 0.3,
-     "sinal": 0.06622600820112173,
+     "sinal": 0.04364337939987544,
      "disponivel": true,
      "variaveis": [
       {
@@ -91,12 +91,12 @@
        "disponivel": true,
        "variacao": {
         "de": "2026-11-19",
-        "para": "2026-12-21",
-        "pct": -1.8554745390953795,
-        "pp": -3.13,
+        "para": "2026-12-22",
+        "pct": -3.3434109905744185,
+        "pp": -5.64,
         "valor_de": 168.69,
-        "valor_para": 165.56,
-        "valor": -1.8554745390953795,
+        "valor_para": 163.05,
+        "valor": -3.3434109905744185,
         "medida": "pct",
         "iStart": 28
        },
@@ -106,16 +106,16 @@
        "componentes_usados": {
         "momento": {
          "percentil": null,
-         "sinal": -0.09277372695476897,
+         "sinal": -0.16717054952872093,
          "qualidade": "limitada",
          "n": 2
         }
        },
-       "sinal_bruto": -0.09277372695476897,
+       "sinal_bruto": -0.16717054952872093,
        "qualidade": "limitada",
        "n_historico": 2,
-       "data_referencia": "2026-12-21",
-       "sinal": -0.09277372695476897
+       "data_referencia": "2026-12-22",
+       "sinal": -0.16717054952872093
       },
       {
        "id": "milho_cepea",
@@ -125,12 +125,12 @@
        "disponivel": true,
        "variacao": {
         "de": "2026-11-19",
-        "para": "2026-12-21",
-        "pct": -2.807328605200954,
-        "pp": -1.9,
+        "para": "2026-12-22",
+        "pct": -2.6743498817966933,
+        "pp": -1.81,
         "valor_de": 67.68,
-        "valor_para": 65.78,
-        "valor": -2.807328605200954,
+        "valor_para": 65.87,
+        "valor": -2.6743498817966933,
         "medida": "pct",
         "iStart": 28
        },
@@ -140,25 +140,25 @@
        "componentes_usados": {
         "momento": {
          "percentil": null,
-         "sinal": -0.1403664302600477,
+         "sinal": -0.13371749408983466,
          "qualidade": "limitada",
          "n": 2
         }
        },
-       "sinal_bruto": -0.1403664302600477,
+       "sinal_bruto": -0.13371749408983466,
        "qualidade": "limitada",
        "n_historico": 2,
-       "data_referencia": "2026-12-21",
-       "sinal": -0.1403664302600477
+       "data_referencia": "2026-12-22",
+       "sinal": -0.13371749408983466
       }
      ],
-     "contribuicao_pontos": 1.53
+     "contribuicao_pontos": 1.01
     },
     {
      "id": "capital",
      "nome": "Custo do capital e crédito",
      "peso": 0.25,
-     "sinal": -0.13975390379580901,
+     "sinal": -0.1397138462276171,
      "disponivel": true,
      "variaveis": [
       {
@@ -168,19 +168,19 @@
        "porque": "Juros básicos mais altos encarecem financiamentos livres e reduzem o apetite por investimento; linhas equalizadas (Plano Safra/BNDES) amortecem parte do efeito.",
        "disponivel": true,
        "variacao": {
-        "de": "2026-11-22",
-        "para": "2026-12-22",
+        "de": "2026-11-23",
+        "para": "2026-12-23",
         "pct": 0,
         "pp": 0,
         "valor_de": 13.75,
         "valor_para": 13.75,
         "valor": 0,
         "medida": "pp",
-        "iStart": 3310
+        "iStart": 3311
        },
        "medida": "pp",
        "percentil": 0.5228310502283106,
-       "percentil_nivel": 0.7676646706586826,
+       "percentil_nivel": 0.7675845555222988,
        "componentes_usados": {
         "momento": {
          "percentil": 0.5228310502283106,
@@ -189,17 +189,17 @@
          "n": 657
         },
         "nivel": {
-         "percentil": 0.7676646706586826,
-         "sinal": 0.5353293413173652,
-         "n": 3340,
+         "percentil": 0.7675845555222988,
+         "sinal": 0.5351691110445975,
+         "n": 3341,
          "desde": "2017-10-30"
         }
        },
-       "sinal_bruto": 0.29049572088699316,
+       "sinal_bruto": 0.2904156057506093,
        "qualidade": "percentil",
        "n_historico": 657,
-       "data_referencia": "2026-12-22",
-       "sinal": -0.29049572088699316
+       "data_referencia": "2026-12-23",
+       "sinal": -0.2904156057506093
       },
       {
        "id": "focus_selic_prox_ano",
@@ -414,15 +414,15 @@
    ],
    "suficiente": true,
    "regionais_usados": [],
-   "valor": 44,
-   "valor_bruto": 43.81,
+   "valor": 43,
+   "valor_bruto": 43.29,
    "classificacao": "Misto / neutro",
    "confianca": "baixa",
    "motivo_confianca": "cobertura 65% dos pesos; 7 variáveis com dado atual; 46% do peso com histórico curto (sem percentil); modelo ainda não calibrado com vendas da JR Agro; nenhum indicador regional (MT/RO/AC) atual — leitura baseada só em dados nacionais",
    "contraditorio": false,
    "sensibilidade": {
-    "min": 43,
-    "max": 45,
+    "min": 42,
+    "max": 44,
     "muda_classificacao": false
    }
   },
@@ -434,7 +434,7 @@
      "id": "receita_pec",
      "nome": "Receita do pecuarista",
      "peso": 0.45,
-     "sinal": -0.01137800252844472,
+     "sinal": -0.018963337547408345,
      "disponivel": true,
      "variaveis": [
       {
@@ -454,12 +454,12 @@
        "disponivel": true,
        "variacao": {
         "de": "2026-11-19",
-        "para": "2026-12-21",
-        "pct": -0.2275600505688944,
-        "pp": -0.9,
+        "para": "2026-12-22",
+        "pct": -0.37926675094816686,
+        "pp": -1.5,
         "valor_de": 395.5,
-        "valor_para": 394.6,
-        "valor": -0.2275600505688944,
+        "valor_para": 394,
+        "valor": -0.37926675094816686,
         "medida": "pct",
         "iStart": 28
        },
@@ -469,25 +469,25 @@
        "componentes_usados": {
         "momento": {
          "percentil": null,
-         "sinal": -0.01137800252844472,
+         "sinal": -0.018963337547408345,
          "qualidade": "limitada",
          "n": 2
         }
        },
-       "sinal_bruto": -0.01137800252844472,
+       "sinal_bruto": -0.018963337547408345,
        "qualidade": "limitada",
        "n_historico": 2,
-       "data_referencia": "2026-12-21",
-       "sinal": -0.01137800252844472
+       "data_referencia": "2026-12-22",
+       "sinal": -0.018963337547408345
       }
      ],
-     "contribuicao_pontos": -0.28
+     "contribuicao_pontos": -0.47
     },
     {
      "id": "custo_racao",
      "nome": "Custo de alimentação animal",
      "peso": 0.2,
-     "sinal": 0.1403664302600477,
+     "sinal": 0.13371749408983466,
      "disponivel": true,
      "variaveis": [
       {
@@ -507,12 +507,12 @@
        "disponivel": true,
        "variacao": {
         "de": "2026-11-19",
-        "para": "2026-12-21",
-        "pct": -2.807328605200954,
-        "pp": -1.9,
+        "para": "2026-12-22",
+        "pct": -2.6743498817966933,
+        "pp": -1.81,
         "valor_de": 67.68,
-        "valor_para": 65.78,
-        "valor": -2.807328605200954,
+        "valor_para": 65.87,
+        "valor": -2.6743498817966933,
         "medida": "pct",
         "iStart": 28
        },
@@ -522,25 +522,25 @@
        "componentes_usados": {
         "momento": {
          "percentil": null,
-         "sinal": -0.1403664302600477,
+         "sinal": -0.13371749408983466,
          "qualidade": "limitada",
          "n": 2
         }
        },
-       "sinal_bruto": -0.1403664302600477,
+       "sinal_bruto": -0.13371749408983466,
        "qualidade": "limitada",
        "n_historico": 2,
-       "data_referencia": "2026-12-21",
-       "sinal": 0.1403664302600477
+       "data_referencia": "2026-12-22",
+       "sinal": 0.13371749408983466
       }
      ],
-     "contribuicao_pontos": 1.56
+     "contribuicao_pontos": 1.49
     },
     {
      "id": "capital_pec",
      "nome": "Custo do capital",
      "peso": 0.25,
-     "sinal": -0.13975390379580901,
+     "sinal": -0.1397138462276171,
      "disponivel": true,
      "variaveis": [
       {
@@ -550,19 +550,19 @@
        "porque": "Juros altos encarecem o investimento.",
        "disponivel": true,
        "variacao": {
-        "de": "2026-11-22",
-        "para": "2026-12-22",
+        "de": "2026-11-23",
+        "para": "2026-12-23",
         "pct": 0,
         "pp": 0,
         "valor_de": 13.75,
         "valor_para": 13.75,
         "valor": 0,
         "medida": "pp",
-        "iStart": 3310
+        "iStart": 3311
        },
        "medida": "pp",
        "percentil": 0.5228310502283106,
-       "percentil_nivel": 0.7676646706586826,
+       "percentil_nivel": 0.7675845555222988,
        "componentes_usados": {
         "momento": {
          "percentil": 0.5228310502283106,
@@ -571,17 +571,17 @@
          "n": 657
         },
         "nivel": {
-         "percentil": 0.7676646706586826,
-         "sinal": 0.5353293413173652,
-         "n": 3340,
+         "percentil": 0.7675845555222988,
+         "sinal": 0.5351691110445975,
+         "n": 3341,
          "desde": "2017-10-30"
         }
        },
-       "sinal_bruto": 0.29049572088699316,
+       "sinal_bruto": 0.2904156057506093,
        "qualidade": "percentil",
        "n_historico": 657,
-       "data_referencia": "2026-12-22",
-       "sinal": -0.29049572088699316
+       "data_referencia": "2026-12-23",
+       "sinal": -0.2904156057506093
       },
       {
        "id": "focus_selic_prox_ano",
@@ -669,25 +669,25 @@
    "suficiente": true,
    "regionais_usados": [],
    "valor": 49,
-   "valor_bruto": 49.33,
+   "valor_bruto": 49.07,
    "classificacao": "Misto / neutro",
    "confianca": "baixa",
    "motivo_confianca": "cobertura 90% dos pesos; 4 variáveis com dado atual; 72% do peso com histórico curto (sem percentil); modelo ainda não calibrado com vendas da JR Agro; nenhum indicador regional (MT/RO/AC) atual — leitura baseada só em dados nacionais",
    "contraditorio": false,
    "sensibilidade": {
     "min": 49,
-    "max": 50,
+    "max": 49,
     "muda_classificacao": false
    }
   }
  },
  "diagnostico": {
-  "data_analise": "2026-12-22T17:15:28.248Z",
+  "data_analise": "2026-12-23T02:14:51.822Z",
   "situacao": "misto",
   "recomendacao": "MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO",
   "confianca": "baixa",
   "criterio_confianca": "Menor confiança entre os componentes.",
-  "resumo_executivo": "Índice geral em 46/100 (misto / neutro), confiança baixa. Pesam a favor: o índice de commodities agro do BC. Pesam contra: a inflação esperada para o próximo ano e o IPCA em 12 meses. Preço de commodity em alta melhora a perspectiva de receita, mas não equivale a dinheiro disponível para investir. Leitura do dia: misto. Isso descreve o ambiente, não é previsão de venda — a decisão de cada cliente depende da situação financeira e operacional dele.",
+  "resumo_executivo": "Índice geral em 45/100 (misto / neutro), confiança baixa. Pesam a favor: o índice de commodities agro do BC. Pesam contra: a inflação esperada para o próximo ano e o IPCA em 12 meses. Preço de commodity em alta melhora a perspectiva de receita, mas não equivale a dinheiro disponível para investir. Leitura do dia: misto. Isso descreve o ambiente, não é previsão de venda — a decisão de cada cliente depende da situação financeira e operacional dele.",
   "fatores_favoraveis": [
    {
     "id": "icbr_agro",
@@ -765,9 +765,9 @@
     "indicador": "Taxa Selic — meta Copom",
     "curto": "a Selic",
     "bloco": "Custo do capital e crédito",
-    "o_que_aconteceu": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
-    "variacao": "0,00 p.p. (13,75% → 13,75%, 22/11/2026 → 22/12/2026)",
-    "periodo": "22/11/2026 a 22/12/2026",
+    "o_que_aconteceu": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
+    "variacao": "0,00 p.p. (13,75% → 13,75%, 23/11/2026 → 23/12/2026)",
+    "periodo": "23/11/2026 a 23/12/2026",
     "fonte": "Banco Central do Brasil — SGS série 432",
     "fonte_url": "https://www3.bcb.gov.br/sgspub/",
     "porque_importa": "Juros básicos mais altos encarecem financiamentos livres e reduzem o apetite por investimento; linhas equalizadas (Plano Safra/BNDES) amortecem parte do efeito.",
@@ -778,7 +778,7 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.29049572088699316
+    "forca": 0.2904156057506093
    },
    {
     "id": "selic_meta",
@@ -787,9 +787,9 @@
     "indicador": "Taxa Selic — meta Copom",
     "curto": "a Selic",
     "bloco": "Custo do capital",
-    "o_que_aconteceu": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
-    "variacao": "0,00 p.p. (13,75% → 13,75%, 22/11/2026 → 22/12/2026)",
-    "periodo": "22/11/2026 a 22/12/2026",
+    "o_que_aconteceu": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
+    "variacao": "0,00 p.p. (13,75% → 13,75%, 23/11/2026 → 23/12/2026)",
+    "periodo": "23/11/2026 a 23/12/2026",
     "fonte": "Banco Central do Brasil — SGS série 432",
     "fonte_url": "https://www3.bcb.gov.br/sgspub/",
     "porque_importa": "Juros altos encarecem o investimento.",
@@ -800,10 +800,8 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.29049572088699316
-   }
-  ],
-  "fatores_neutros": [
+    "forca": 0.2904156057506093
+   },
    {
     "id": "soja_cepea",
     "chave": "agricola:soja_cepea",
@@ -811,9 +809,9 @@
     "indicador": "Soja — Indicador Cepea Paranaguá",
     "curto": "a soja em Paranaguá (Cepea)",
     "bloco": "Receita esperada do produtor",
-    "o_que_aconteceu": "Soja — Indicador Cepea Paranaguá: 165,56 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "-1,9% (19/11/2026 → 21/12/2026)",
-    "periodo": "19/11/2026 a 21/12/2026",
+    "o_que_aconteceu": "Soja — Indicador Cepea Paranaguá: 163,05 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "-3,3% (19/11/2026 → 22/12/2026)",
+    "periodo": "19/11/2026 a 22/12/2026",
     "fonte": "Cepea/Esalq-USP (CC BY-NC 4.0)",
     "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
     "porque_importa": "Referência nacional diária da soja (Paranaguá). Move junto com o preço em MT, mas não o substitui: frete e base regional diferem. Fica no mesmo bloco da soja MT para não contar duas vezes.",
@@ -823,8 +821,10 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.09277372695476897
-   },
+    "forca": 0.16717054952872093
+   }
+  ],
+  "fatores_neutros": [
    {
     "id": "milho_cepea",
     "chave": "agricola:milho_cepea",
@@ -832,9 +832,9 @@
     "indicador": "Milho — Indicador Cepea (Campinas)",
     "curto": "o milho no indicador Cepea",
     "bloco": "Receita esperada do produtor",
-    "o_que_aconteceu": "Milho — Indicador Cepea (Campinas): 65,78 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "-2,8% (19/11/2026 → 21/12/2026)",
-    "periodo": "19/11/2026 a 21/12/2026",
+    "o_que_aconteceu": "Milho — Indicador Cepea (Campinas): 65,87 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "-2,7% (19/11/2026 → 22/12/2026)",
+    "periodo": "19/11/2026 a 22/12/2026",
     "fonte": "Cepea/Esalq-USP (CC BY-NC 4.0)",
     "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
     "porque_importa": "Referência nacional diária do milho. Mesmo bloco do milho MT (média, sem dupla contagem).",
@@ -844,7 +844,7 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.1403664302600477
+    "forca": 0.13371749408983466
    },
    {
     "id": "focus_selic_prox_ano",
@@ -876,9 +876,9 @@
     "indicador": "Boi gordo — Indicador Cepea (SP)",
     "curto": "a arroba do boi no indicador Cepea",
     "bloco": "Receita do pecuarista",
-    "o_que_aconteceu": "Boi gordo — Indicador Cepea (SP): 394,60 R$/@ (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "-0,2% (19/11/2026 → 21/12/2026)",
-    "periodo": "19/11/2026 a 21/12/2026",
+    "o_que_aconteceu": "Boi gordo — Indicador Cepea (SP): 394,00 R$/@ (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "-0,4% (19/11/2026 → 22/12/2026)",
+    "periodo": "19/11/2026 a 22/12/2026",
     "fonte": "Cepea/Esalq-USP (CC BY-NC 4.0)",
     "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
     "porque_importa": "Referência nacional diária da arroba (SP). Mesmo bloco do boi MT.",
@@ -888,7 +888,7 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.01137800252844472
+    "forca": 0.018963337547408345
    },
    {
     "id": "milho_cepea",
@@ -897,9 +897,9 @@
     "indicador": "Milho — Indicador Cepea (Campinas)",
     "curto": "o milho no indicador Cepea",
     "bloco": "Custo de alimentação animal",
-    "o_que_aconteceu": "Milho — Indicador Cepea (Campinas): 65,78 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "-2,8% (19/11/2026 → 21/12/2026)",
-    "periodo": "19/11/2026 a 21/12/2026",
+    "o_que_aconteceu": "Milho — Indicador Cepea (Campinas): 65,87 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "-2,7% (19/11/2026 → 22/12/2026)",
+    "periodo": "19/11/2026 a 22/12/2026",
     "fonte": "Cepea/Esalq-USP (CC BY-NC 4.0)",
     "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
     "porque_importa": "Milho mais caro encarece ração (referência nacional).",
@@ -909,7 +909,7 @@
      "Dado nacional — não reflete necessariamente MT, RO ou AC.",
      "Associação econômica esperada, não causalidade comprovada nas vendas da JR Agro."
     ],
-    "forca": 0.1403664302600477
+    "forca": 0.13371749408983466
    },
    {
     "id": "focus_selic_prox_ano",
@@ -944,7 +944,7 @@
   ],
   "sinais_contraditorios": false,
   "mudancas_vs_anterior": [
-   "Índice geral estável em 46 (anterior: 21/12/2026)."
+   "Índice geral caiu 1 ponto(s) desde 22/12/2026 (46 → 45)."
   ],
   "fatos": {
    "usd_brl": {
@@ -957,10 +957,10 @@
    },
    "selic_meta": {
     "id": "selic_meta",
-    "nivel": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
-    "variacao": "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 22/11/2026 e 22/12/2026 (Banco Central do Brasil)",
+    "nivel": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
+    "variacao": "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 23/11/2026 e 23/12/2026 (Banco Central do Brasil)",
     "direcao": "estável",
-    "msg": "a Selic ficou de 13,75% para 13,75% entre 22/11 e 22/12 (Banco Central do Brasil)",
+    "msg": "a Selic ficou de 13,75% para 13,75% entre 23/11 e 23/12 (Banco Central do Brasil)",
     "tipo": "oficial"
    },
    "ipca_12m": {
@@ -997,43 +997,43 @@
    },
    "soja_cepea": {
     "id": "soja_cepea",
-    "nivel": "Soja — Indicador Cepea Paranaguá: 165,56 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "Soja — Indicador Cepea Paranaguá variou -1,9% entre 19/11/2026 e 21/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "nivel": "Soja — Indicador Cepea Paranaguá: 163,05 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "Soja — Indicador Cepea Paranaguá variou -3,3% entre 19/11/2026 e 22/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "direcao": "queda",
-    "msg": "a soja em Paranaguá (Cepea) caiu 1,9% entre 19/11 e 21/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "msg": "a soja em Paranaguá (Cepea) caiu 3,3% entre 19/11 e 22/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "tipo": "oficial"
    },
    "milho_cepea": {
     "id": "milho_cepea",
-    "nivel": "Milho — Indicador Cepea (Campinas): 65,78 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "Milho — Indicador Cepea (Campinas) variou -2,8% entre 19/11/2026 e 21/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "nivel": "Milho — Indicador Cepea (Campinas): 65,87 R$/saca 60 kg (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "Milho — Indicador Cepea (Campinas) variou -2,7% entre 19/11/2026 e 22/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "direcao": "queda",
-    "msg": "o milho no indicador Cepea caiu 2,8% entre 19/11 e 21/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "msg": "o milho no indicador Cepea caiu 2,7% entre 19/11 e 22/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "tipo": "oficial"
    },
    "boi_cepea": {
     "id": "boi_cepea",
-    "nivel": "Boi gordo — Indicador Cepea (SP): 394,60 R$/@ (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "Boi gordo — Indicador Cepea (SP) variou -0,2% entre 19/11/2026 e 21/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "nivel": "Boi gordo — Indicador Cepea (SP): 394,00 R$/@ (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "Boi gordo — Indicador Cepea (SP) variou -0,4% entre 19/11/2026 e 22/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "direcao": "estável",
-    "msg": "a arroba do boi no indicador Cepea ficou estável, variando 0,2% entre 19/11 e 21/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "msg": "a arroba do boi no indicador Cepea ficou estável, variando 0,4% entre 19/11 e 22/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "tipo": "oficial"
    },
    "algodao_cepea": {
     "id": "algodao_cepea",
-    "nivel": "Algodão em pluma — Indicador Cepea: 461,56 centavos de R$/lp (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 21/12/2026)",
-    "variacao": "Algodão em pluma — Indicador Cepea variou +10,1% entre 19/11/2026 e 21/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "nivel": "Algodão em pluma — Indicador Cepea: 461,56 centavos de R$/lp (Cepea/Esalq-USP (CC BY-NC 4.0), ref. 22/12/2026)",
+    "variacao": "Algodão em pluma — Indicador Cepea variou +10,1% entre 19/11/2026 e 22/12/2026 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "direcao": "alta",
-    "msg": "o algodão no indicador Cepea subiu 10,1% entre 19/11 e 21/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
+    "msg": "o algodão no indicador Cepea subiu 10,1% entre 19/11 e 22/12 (Cepea/Esalq-USP (CC BY-NC 4.0))",
     "tipo": "oficial"
    }
   },
   "tendencia_indice": {
    "status": "ok",
    "rotulo": "estável",
-   "diferenca": 0.4,
+   "diferenca": 1,
    "texto": "Média dos últimos 5 dias: 44; 5 dias anteriores: 43 (estável).",
-   "dias": 39
+   "dias": 40
   },
   "sinais_momento_compra": [
    {
@@ -1061,7 +1061,7 @@
    "tipo_dado": "oficial",
    "praca": null,
    "status": "atual",
-   "idade_dias": 0,
+   "idade_dias": 1,
    "variacoes": {
     "diaria": {
      "de": "2026-12-21",
@@ -1347,8 +1347,8 @@
     ]
    ],
    "historico_url": "data/observations/usd_brl.json",
-   "fonte_consultada_em": "2026-12-22T17:15:29.091Z",
-   "dado_novo_nesta_execucao": true,
+   "fonte_consultada_em": "2026-12-23T02:14:52.579Z",
+   "dado_novo_nesta_execucao": false,
    "conferencia": {
     "status": "confirmado",
     "fonte": "Banco Central Europeu (taxa de referência, via api.frankfurter.dev)",
@@ -1369,40 +1369,40 @@
    "abrangencia": "Brasil",
    "coleta": "bcb_sgs",
    "valor": 13.75,
-   "data_referencia": "2026-12-22",
-   "coletado_em": "2026-12-22T03:18:22.055Z",
+   "data_referencia": "2026-12-23",
+   "coletado_em": "2026-12-23T02:14:53.146Z",
    "tipo_dado": "oficial",
    "praca": null,
    "status": "atual",
    "idade_dias": 0,
    "variacoes": {
     "diaria": {
-     "de": "2026-12-21",
-     "para": "2026-12-22",
+     "de": "2026-12-22",
+     "para": "2026-12-23",
      "pct": 0,
      "pp": 0,
      "valor_de": 13.75,
      "valor_para": 13.75
     },
     "semanal": {
-     "de": "2026-12-15",
-     "para": "2026-12-22",
+     "de": "2026-12-16",
+     "para": "2026-12-23",
      "pct": 0,
      "pp": 0,
      "valor_de": 13.75,
      "valor_para": 13.75
     },
     "mensal": {
-     "de": "2026-11-22",
-     "para": "2026-12-22",
+     "de": "2026-11-23",
+     "para": "2026-12-23",
      "pct": 0,
      "pp": 0,
      "valor_de": 13.75,
      "valor_para": 13.75
     },
     "anual": {
-     "de": "2025-12-22",
-     "para": "2026-12-22",
+     "de": "2025-12-23",
+     "para": "2026-12-23",
      "pct": -8.333333333333332,
      "pp": -1.25,
      "valor_de": 15,
@@ -1416,10 +1416,6 @@
    "interpretacao": "No mês: juros estáveis: argumento de financiamento depende da linha disponível, não do movimento da Selic.",
    "aviso": [],
    "sparkline": [
-    [
-     "2026-10-24",
-     13.75
-    ],
     [
      "2026-10-25",
      13.75
@@ -1655,11 +1651,15 @@
     [
      "2026-12-22",
      13.75
+    ],
+    [
+     "2026-12-23",
+     13.75
     ]
    ],
    "historico_url": "data/observations/selic_meta.json",
-   "fonte_consultada_em": "2026-12-22T17:15:29.660Z",
-   "dado_novo_nesta_execucao": false
+   "fonte_consultada_em": "2026-12-23T02:14:53.156Z",
+   "dado_novo_nesta_execucao": true
   },
   {
    "id": "ipca_12m",
@@ -1677,7 +1677,7 @@
    "tipo_dado": "oficial",
    "praca": null,
    "status": "atual",
-   "idade_dias": 51,
+   "idade_dias": 52,
    "variacoes": {
     "mensal": {
      "de": "2026-10-01",
@@ -1945,7 +1945,7 @@
     ]
    ],
    "historico_url": "data/observations/ipca_12m.json",
-   "fonte_consultada_em": "2026-12-22T17:15:30.226Z",
+   "fonte_consultada_em": "2026-12-23T02:14:53.747Z",
    "dado_novo_nesta_execucao": false
   },
   {
@@ -1964,7 +1964,7 @@
    "tipo_dado": "oficial",
    "praca": null,
    "status": "atual",
-   "idade_dias": 51,
+   "idade_dias": 52,
    "variacoes": {
     "mensal": {
      "de": "2026-10-01",
@@ -2234,7 +2234,7 @@
     ]
    ],
    "historico_url": "data/observations/icbr_agro.json",
-   "fonte_consultada_em": "2026-12-22T17:15:30.771Z",
+   "fonte_consultada_em": "2026-12-23T02:14:54.428Z",
    "dado_novo_nesta_execucao": false
   },
   {
@@ -2253,7 +2253,7 @@
    "tipo_dado": "expectativa",
    "praca": null,
    "status": "atual",
-   "idade_dias": 4,
+   "idade_dias": 5,
    "variacoes": {
     "semanal": {
      "de": "2026-12-17",
@@ -2531,7 +2531,7 @@
     ]
    ],
    "historico_url": "data/observations/focus_selic_prox_ano.json",
-   "fonte_consultada_em": "2026-12-22T17:15:31.483Z",
+   "fonte_consultada_em": "2026-12-23T02:14:55.095Z",
    "dado_novo_nesta_execucao": false
   },
   {
@@ -2550,7 +2550,7 @@
    "tipo_dado": "expectativa",
    "praca": null,
    "status": "atual",
-   "idade_dias": 4,
+   "idade_dias": 5,
    "variacoes": {
     "semanal": {
      "de": "2026-12-17",
@@ -2828,7 +2828,7 @@
     ]
    ],
    "historico_url": "data/observations/focus_ipca_prox_ano.json",
-   "fonte_consultada_em": "2026-12-22T17:15:32.078Z",
+   "fonte_consultada_em": "2026-12-23T02:14:55.279Z",
    "dado_novo_nesta_execucao": false
   },
   {
@@ -2952,7 +2952,7 @@
    "tipo_dado": "manual",
    "praca": "MT (total)",
    "status": "desatualizado",
-   "idade_dias": 60,
+   "idade_dias": 61,
    "variacoes": {},
    "tendencia": {
     "rotulo": "indefinida",
@@ -2960,7 +2960,7 @@
    },
    "interpretacao": "Só há um registro comparável até agora; a leitura de tendência aparece a partir da próxima atualização.",
    "aviso": [
-    "Último dado é de 60 dias atrás — não representa hoje."
+    "Último dado é de 61 dias atrás — não representa hoje."
    ],
    "sparkline": [
     [
@@ -3003,7 +3003,7 @@
    "tipo_dado": "manual",
    "praca": "MT",
    "status": "desatualizado",
-   "idade_dias": 82,
+   "idade_dias": 83,
    "variacoes": {},
    "tendencia": {
     "rotulo": "indefinida",
@@ -3011,7 +3011,7 @@
    },
    "interpretacao": "Só há um registro comparável até agora; a leitura de tendência aparece a partir da próxima atualização.",
    "aviso": [
-    "Último dado é de 82 dias atrás — não representa hoje."
+    "Último dado é de 83 dias atrás — não representa hoje."
    ],
    "sparkline": [
     [
@@ -3033,42 +3033,42 @@
    "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
    "abrangencia": "Brasil (porto de Paranaguá — referência nacional)",
    "coleta": "cepea_widget",
-   "valor": 165.56,
-   "data_referencia": "2026-12-21",
-   "coletado_em": "2026-12-22T03:18:25.992Z",
+   "valor": 163.05,
+   "data_referencia": "2026-12-22",
+   "coletado_em": "2026-12-23T02:14:57.707Z",
    "tipo_dado": "oficial",
    "praca": "Paranaguá (PR)",
    "status": "atual",
    "idade_dias": 1,
    "variacoes": {
     "diaria": {
-     "de": "2026-12-18",
-     "para": "2026-12-21",
-     "pct": -0.018117036052902432,
-     "pp": -0.03,
-     "valor_de": 165.59,
-     "valor_para": 165.56
+     "de": "2026-12-21",
+     "para": "2026-12-22",
+     "pct": -1.5160666827736113,
+     "pp": -2.51,
+     "valor_de": 165.56,
+     "valor_para": 163.05
     },
     "semanal": {
-     "de": "2026-12-14",
-     "para": "2026-12-21",
-     "pct": -0.415037593984961,
-     "pp": -0.69,
-     "valor_de": 166.25,
-     "valor_para": 165.56
+     "de": "2026-12-15",
+     "para": "2026-12-22",
+     "pct": -1.7238261708154936,
+     "pp": -2.86,
+     "valor_de": 165.91,
+     "valor_para": 163.05
     },
     "mensal": {
      "de": "2026-11-19",
-     "para": "2026-12-21",
-     "pct": -1.8554745390953795,
-     "pp": -3.13,
+     "para": "2026-12-22",
+     "pct": -3.3434109905744185,
+     "pp": -5.64,
      "valor_de": 168.69,
-     "valor_para": 165.56
+     "valor_para": 163.05
     }
    },
    "tendencia": {
     "rotulo": "queda",
-    "pct_periodo": -2.5696131444112673
+    "pct_periodo": -2.458165418234183
    },
    "interpretacao": "No mês: soja em queda na referência nacional.",
    "aviso": [],
@@ -3268,11 +3268,15 @@
     [
      "2026-12-21",
      165.56
+    ],
+    [
+     "2026-12-22",
+     163.05
     ]
    ],
    "historico_url": "data/observations/soja_cepea.json",
-   "fonte_consultada_em": "2026-12-22T17:15:34.818Z",
-   "dado_novo_nesta_execucao": false
+   "fonte_consultada_em": "2026-12-23T02:14:57.708Z",
+   "dado_novo_nesta_execucao": true
   },
   {
    "id": "milho_cepea",
@@ -3284,42 +3288,42 @@
    "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
    "abrangencia": "Brasil (região de Campinas/SP — referência nacional)",
    "coleta": "cepea_widget",
-   "valor": 65.78,
-   "data_referencia": "2026-12-21",
-   "coletado_em": "2026-12-22T03:18:25.992Z",
+   "valor": 65.87,
+   "data_referencia": "2026-12-22",
+   "coletado_em": "2026-12-23T02:14:57.707Z",
    "tipo_dado": "oficial",
    "praca": "Campinas (SP)",
    "status": "atual",
    "idade_dias": 1,
    "variacoes": {
     "diaria": {
-     "de": "2026-12-18",
-     "para": "2026-12-21",
-     "pct": 0.07606876616460849,
-     "pp": 0.05,
-     "valor_de": 65.73,
-     "valor_para": 65.78
+     "de": "2026-12-21",
+     "para": "2026-12-22",
+     "pct": 0.13681970203709853,
+     "pp": 0.09,
+     "valor_de": 65.78,
+     "valor_para": 65.87
     },
     "semanal": {
-     "de": "2026-12-14",
-     "para": "2026-12-21",
-     "pct": -0.5893909626719066,
-     "pp": -0.39,
-     "valor_de": 66.17,
-     "valor_para": 65.78
+     "de": "2026-12-15",
+     "para": "2026-12-22",
+     "pct": -0.3177966101694821,
+     "pp": -0.21,
+     "valor_de": 66.08,
+     "valor_para": 65.87
     },
     "mensal": {
      "de": "2026-11-19",
-     "para": "2026-12-21",
-     "pct": -2.807328605200954,
-     "pp": -1.9,
+     "para": "2026-12-22",
+     "pct": -2.6743498817966933,
+     "pp": -1.81,
      "valor_de": 67.68,
-     "valor_para": 65.78
+     "valor_para": 65.87
     }
    },
    "tendencia": {
     "rotulo": "queda",
-    "pct_periodo": -4.078094811114306
+    "pct_periodo": -4.1022187301230915
    },
    "interpretacao": "No mês: milho em queda na referência nacional.",
    "aviso": [],
@@ -3519,11 +3523,15 @@
     [
      "2026-12-21",
      65.78
+    ],
+    [
+     "2026-12-22",
+     65.87
     ]
    ],
    "historico_url": "data/observations/milho_cepea.json",
-   "fonte_consultada_em": "2026-12-22T17:15:34.818Z",
-   "dado_novo_nesta_execucao": false
+   "fonte_consultada_em": "2026-12-23T02:14:57.708Z",
+   "dado_novo_nesta_execucao": true
   },
   {
    "id": "boi_cepea",
@@ -3535,42 +3543,42 @@
    "fonte_url": "https://www.cepea.org.br/br/widget.aspx",
    "abrangencia": "Brasil (estado de São Paulo — referência nacional)",
    "coleta": "cepea_widget",
-   "valor": 394.6,
-   "data_referencia": "2026-12-21",
-   "coletado_em": "2026-12-22T03:18:25.992Z",
+   "valor": 394,
+   "data_referencia": "2026-12-22",
+   "coletado_em": "2026-12-23T02:14:57.707Z",
    "tipo_dado": "oficial",
    "praca": "SP",
    "status": "atual",
    "idade_dias": 1,
    "variacoes": {
     "diaria": {
-     "de": "2026-12-18",
-     "para": "2026-12-21",
-     "pct": 0.2668021852369486,
-     "pp": 1.05,
-     "valor_de": 393.55,
-     "valor_para": 394.6
+     "de": "2026-12-21",
+     "para": "2026-12-22",
+     "pct": -0.1520527116066961,
+     "pp": -0.6,
+     "valor_de": 394.6,
+     "valor_para": 394
     },
     "semanal": {
-     "de": "2026-12-14",
-     "para": "2026-12-21",
-     "pct": 0.012672665061465308,
-     "pp": 0.05,
-     "valor_de": 394.55,
-     "valor_para": 394.6
+     "de": "2026-12-15",
+     "para": "2026-12-22",
+     "pct": -0.12674271229404308,
+     "pp": -0.5,
+     "valor_de": 394.5,
+     "valor_para": 394
     },
     "mensal": {
      "de": "2026-11-19",
-     "para": "2026-12-21",
-     "pct": -0.2275600505688944,
-     "pp": -0.9,
+     "para": "2026-12-22",
+     "pct": -0.37926675094816686,
+     "pp": -1.5,
      "valor_de": 395.5,
-     "valor_para": 394.6
+     "valor_para": 394
     }
    },
    "tendencia": {
     "rotulo": "estável",
-    "pct_periodo": -0.7187996316715518
+    "pct_periodo": -0.8935731469813224
    },
    "interpretacao": "No mês: arroba estável na referência nacional.",
    "aviso": [],
@@ -3766,11 +3774,15 @@
     [
      "2026-12-21",
      394.6
+    ],
+    [
+     "2026-12-22",
+     394
     ]
    ],
    "historico_url": "data/observations/boi_cepea.json",
-   "fonte_consultada_em": "2026-12-22T17:15:34.818Z",
-   "dado_novo_nesta_execucao": false
+   "fonte_consultada_em": "2026-12-23T02:14:57.709Z",
+   "dado_novo_nesta_execucao": true
   },
   {
    "id": "algodao_cepea",
@@ -3783,32 +3795,32 @@
    "abrangencia": "Brasil (referência nacional)",
    "coleta": "cepea_widget",
    "valor": 461.56,
-   "data_referencia": "2026-12-21",
-   "coletado_em": "2026-12-22T03:18:25.992Z",
+   "data_referencia": "2026-12-22",
+   "coletado_em": "2026-12-23T02:14:57.707Z",
    "tipo_dado": "oficial",
    "praca": "Brasil",
    "status": "atual",
    "idade_dias": 1,
    "variacoes": {
     "diaria": {
-     "de": "2026-12-18",
-     "para": "2026-12-21",
-     "pct": 0.11278847822314372,
-     "pp": 0.52,
-     "valor_de": 461.04,
+     "de": "2026-12-21",
+     "para": "2026-12-22",
+     "pct": 0,
+     "pp": 0,
+     "valor_de": 461.56,
      "valor_para": 461.56
     },
     "semanal": {
-     "de": "2026-12-14",
-     "para": "2026-12-21",
-     "pct": 0.553352795085186,
-     "pp": 2.54,
-     "valor_de": 459.02,
+     "de": "2026-12-15",
+     "para": "2026-12-22",
+     "pct": 0.40461170328475393,
+     "pp": 1.86,
+     "valor_de": 459.7,
      "valor_para": 461.56
     },
     "mensal": {
      "de": "2026-11-19",
-     "para": "2026-12-21",
+     "para": "2026-12-22",
      "pct": 10.112842044993673,
      "pp": 42.39,
      "valor_de": 419.17,
@@ -3817,7 +3829,7 @@
    },
    "tendencia": {
     "rotulo": "alta",
-    "pct_periodo": 8.1326408973238
+    "pct_periodo": 7.143672583599697
    },
    "interpretacao": "No mês: algodão em alta na referência nacional.",
    "aviso": [],
@@ -3965,11 +3977,15 @@
     [
      "2026-12-21",
      461.56
+    ],
+    [
+     "2026-12-22",
+     461.56
     ]
    ],
    "historico_url": "data/observations/algodao_cepea.json",
-   "fonte_consultada_em": "2026-12-22T17:15:34.819Z",
-   "dado_novo_nesta_execucao": false
+   "fonte_consultada_em": "2026-12-23T02:14:57.710Z",
+   "dado_novo_nesta_execucao": true
   }
  ],
  "categorias": [
@@ -3979,12 +3995,12 @@
    "termo": "plantadeira",
    "produto": "plantadeiras",
    "segmento": "agricola",
-   "pontos": 3.36,
+   "pontos": 3.32,
    "motivos": [
     "MT: Plantio da soja (equipamento em uso — bom para demonstração e levantar gargalos)",
     "MT: Decisão de compra de plantadeiras para o milho 2ª safra (janela de decisão de compra)",
     "RO: Plantio da soja (equipamento em uso — bom para demonstração e levantar gargalos)",
-    "Índice agrícola: 44/100"
+    "Índice agrícola: 43/100"
    ],
    "marcas": [
     "CRUCIANELLI"
@@ -4013,10 +4029,10 @@
    "termo": "preparo de solo",
    "produto": "grades e descompactadores",
    "segmento": "agricola",
-   "pontos": -0.24,
+   "pontos": -0.28,
    "motivos": [
     "Sem janela de calendário relevante em dezembro",
-    "Índice agrícola: 44/100"
+    "Índice agrícola: 43/100"
    ],
    "marcas": [
     "PICCIN"
@@ -4030,10 +4046,10 @@
    "termo": "distribuição de calcário e adubo",
    "produto": "distribuidores de calcário e adubo",
    "segmento": "agricola",
-   "pontos": -0.24,
+   "pontos": -0.28,
    "motivos": [
     "Sem janela de calendário relevante em dezembro",
-    "Índice agrícola: 44/100"
+    "Índice agrícola: 43/100"
    ],
    "marcas": [
     "PICCIN"
@@ -4047,10 +4063,10 @@
    "termo": "transporte (carretas e transbordos)",
    "produto": "carretas e transbordos",
    "segmento": "agricola",
-   "pontos": -0.24,
+   "pontos": -0.28,
    "motivos": [
     "Sem janela de calendário relevante em dezembro",
-    "Índice agrícola: 44/100"
+    "Índice agrícola: 43/100"
    ],
    "marcas": [],
    "janela_compra": false,
@@ -4071,13 +4087,13 @@
    "regiao": "RO e AC; Norte e Noroeste de MT",
    "base_regiao": "regiões de pecuária bovina relevante; ainda não há indicador regional automático",
    "evidencias": [
-    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 22/11/2026 e 22/12/2026 (Banco Central do Brasil)"
+    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 23/11/2026 e 23/12/2026 (Banco Central do Brasil)"
    ],
    "argumento_central": "Atender quem já tem necessidade definida; manter presença com informação útil.",
    "objecoes": [
     {
      "objecao": "Os juros estão altos demais para financiar agora.",
-     "base": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
+     "base": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
      "resposta": "Não discutir a Selic: levantar as linhas equalizadas disponíveis para o cliente (Plano Safra/BNDES via banco ou cooperativa) e comparar com o custo de seguir com o equipamento atual. Só citar taxa depois de confirmada pelo agente financeiro."
     },
     {
@@ -4100,7 +4116,7 @@
   {
    "segmento": "agricola",
    "status": "cautela",
-   "indice": 44,
+   "indice": 43,
    "confianca": "baixa",
    "titulo": "Agricultura: cenário adverso, só necessidade confirmada",
    "categoria": "Plantadeiras",
@@ -4114,13 +4130,13 @@
    "evidencias": [
     "Focus — mediana IPCA do próximo ano passou de 5,00% para 5,38% entre 18/11/2026 e 18/12/2026 (Banco Central do Brasil)",
     "IPCA acumulado em 12 meses passou de 4,63% para 4,82% entre 01/10/2026 e 01/11/2026 (IBGE, via Banco Central do Brasil)",
-    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 22/11/2026 e 22/12/2026 (Banco Central do Brasil)"
+    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 23/11/2026 e 23/12/2026 (Banco Central do Brasil)"
    ],
    "argumento_central": "Escuta e relacionamento; proposta só para necessidade urgente.",
    "objecoes": [
     {
      "objecao": "Os juros estão altos demais para financiar agora.",
-     "base": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
+     "base": "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
      "resposta": "Não discutir a Selic: levantar as linhas equalizadas disponíveis para o cliente (Plano Safra/BNDES via banco ou cooperativa) e comparar com o custo de seguir com o equipamento atual. Só citar taxa depois de confirmada pelo agente financeiro."
     },
     {
@@ -4158,7 +4174,7 @@
    "regiao": "Onde houver proposta aberta (MT primeiro)",
    "categoria": "Pecuária — alimentação animal (vagões forrageiros/misturadores)",
    "evidencias": [
-    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 22/11/2026 e 22/12/2026 (Banco Central do Brasil)"
+    "Taxa Selic — meta Copom passou de 13,75% para 13,75% entre 23/11/2026 e 23/12/2026 (Banco Central do Brasil)"
    ],
    "argumento": "Atualizar a necessidade do cliente e verificar se a proposta precisa de revisão ou de simulação de pagamento.",
    "pergunta": "O que falta para essa decisão andar — prazo, forma de pagamento ou validação técnica?",
@@ -4203,7 +4219,7 @@
    "regiao": "MT, RO, AC",
    "categoria": "—",
    "evidencias": [
-    "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 22/12/2026)",
+    "Taxa Selic — meta Copom: 13,75% a.a. (Banco Central do Brasil, ref. 23/12/2026)",
     "Focus — mediana Selic fim do próximo ano: 12,75% a.a. (Banco Central do Brasil, ref. 18/12/2026)"
    ],
    "argumento": "Comparar linhas disponíveis (banco, cooperativa de crédito, BNDES/Plano Safra) — confirmar as condições vigentes antes de citar qualquer taxa.",
@@ -4305,8 +4321,8 @@
   "aviso": "Revise antes de enviar. As mensagens citam apenas dados coletados, com fonte e data; não prometem preço, prazo ou condição de financiamento."
  },
  "anterior": {
-  "data": "2026-12-21",
-  "analisado_em": "2026-12-21T19:28:17.056Z",
+  "data": "2026-12-22",
+  "analisado_em": "2026-12-22T17:15:28.248Z",
   "recomendacao": "MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO",
   "situacao": "misto",
   "confianca": "baixa",
@@ -4358,8 +4374,8 @@
     ],
     "componentes": {
      "economia": {
-      "valor": 47,
-      "detalhe": "70% economia agrícola (índice 44) + 30% pecuária (índice 49) — portfólio também atende pastagem."
+      "valor": 46,
+      "detalhe": "70% economia agrícola (índice 43) + 30% pecuária (índice 49) — portfólio também atende pastagem."
      },
      "credito": {
       "valor": 43,
@@ -4491,7 +4507,7 @@
     ],
     "regional_disponivel": true,
     "anterior": {
-     "data": "2026-12-21",
+     "data": "2026-12-22",
      "valor": 34
     },
     "variacao": 0
@@ -4532,8 +4548,8 @@
     "negativos": [],
     "componentes": {
      "economia": {
-      "valor": 44,
-      "detalhe": "Economia agrícola (receita, custos, inflação, demanda); índice agrícola 44/100."
+      "valor": 43,
+      "detalhe": "Economia agrícola (receita, custos, inflação, demanda); índice agrícola 43/100."
      },
      "credito": {
       "valor": 43,
@@ -4705,7 +4721,7 @@
     ],
     "regional_disponivel": true,
     "anterior": {
-     "data": "2026-12-21",
+     "data": "2026-12-22",
      "valor": 67
     },
     "variacao": 0
@@ -5400,22 +5416,22 @@
    "gerado_em": "2026-10-29"
   }
  },
- "boletim_md": "# JR AGRO RADAR — RELATÓRIO DIÁRIO\n**Análise:** 22/12/2026 17:15 UTC · Metodologia 0.3.1-experimental (experimental)\n\n## 1. Cenário econômico e agrícola\n**MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO** · situação misto · confiança baixa\n_[Cálculo]_ Índice geral 46/100 (Misto / neutro); agrícola 44; pecuário 49.\n\n_[Interpretação]_ Índice geral em 46/100 (misto / neutro), confiança baixa. Pesam a favor: o índice de commodities agro do BC. Pesam contra: a inflação esperada para o próximo ano e o IPCA em 12 meses. Preço de commodity em alta melhora a perspectiva de receita, mas não equivale a dinheiro disponível para investir. Leitura do dia: misto. Isso descreve o ambiente, não é previsão de venda — a decisão de cada cliente depende da situação financeira e operacional dele.\n\n**A favor:** Índice de Commodities Brasil (IC-Br) — Agropecuária (+5,9% (01/08/2026 → 01/11/2026)).\n**Contra:** Focus — mediana IPCA do próximo ano (+0,06 p.p. (5,32% → 5,38%, 14/12/2026 → 18/12/2026)); IPCA acumulado em 12 meses (+0,60 p.p. (4,22% → 4,82%, 01/08/2026 → 01/11/2026)); Taxa Selic — meta Copom (0,00 p.p. (13,75% → 13,75%, 22/11/2026 → 22/12/2026)).\n\n## 2. Situação comercial da Piccin\n_[Cálculo]_ Índice Piccin: 34 (+0 vs. 21/12/2026) · confiança baixa.\n- A favor: Perfil de demanda (69) — Área de soja, milho, algodão, café em MT+RO+AC: 2024 → 2025: +3,8% (IBGE PAM).\n- Contra: Aderência do portfólio (0) — 0 de 53 produtos em janela de decisão de compra. Momento agrícola regional (15) — Nenhuma janela do calendário de referência para as categorias da marca neste mês.\n- Sem dado: Sazonalidade de vendas, Evidência de intenção de compra.\n- _[Hipótese comercial]_ Categoria com mais aderência agora: **Grades** — Nenhuma categoria em janela de calendário neste mês; escolhida a de maior portfólio.\n\n## 3. Situação comercial da Crucianelli\n_[Cálculo]_ Índice Crucianelli: 67 (+0 vs. 21/12/2026) · confiança baixa.\n- A favor: Aderência do portfólio (100) — 1 de 1 produtos em janela de decisão de compra. Momento agrícola regional (90) — MT: Decisão de compra de plantadeiras para o milho 2ª safra (janela de decisão de compra). Perfil de demanda (69) — Área de soja, milho, algodão em MT+RO+AC: 2024 → 2025: +3,8% (IBGE PAM).\n- Sem dado: Sazonalidade de vendas, Evidência de intenção de compra.\n- _[Hipótese comercial]_ Categoria com mais aderência agora: **Plantadeiras** — Categoria com a janela de calendário mais forte agora (MT: Plantio da soja).\n\n## 4. Índice de oportunidade por fabricante _[Cálculo]_\n| Componente | Piccin | Crucianelli |\n|---|---|---|\n| economia | 47 | 44 |\n| credito | 43 | 43 |\n| momento | 15 | 90 |\n| aderencia | 0 | 100 |\n| demanda | 69 | 69 |\n| sazonalidade | — | — |\n| crm | — | — |\n| regional (peso 0: usado na região) | — | — |\n| **Índice** | **34** | **67** |\n\nO índice descreve o ambiente para cada marca; não é intenção de compra confirmada nem probabilidade de venda.\n\n## 5. Regiões prioritárias\n- Sorriso (MT) — potencial 100; soja 550.000 ha; bovinos 100.873 cab.\n- Nova Mutum (MT) — potencial 99; soja 415.000 ha; bovinos 144.461 cab.\n- Sapezal (MT) — potencial 99; soja 393.550 ha; bovinos 161.742 cab.\n- Campo Novo do Parecis (MT) — potencial 98; soja 408.000 ha; bovinos 172.397 cab.\n- Diamantino (MT) — potencial 98; soja 405.175 ha; bovinos 121.885 cab.\n- Corumbiara (RO) — potencial 72; soja 56.895 ha; bovinos 322.000 cab.\n- Pimenteiras do Oeste (RO) — potencial 71; soja 51.726 ha; bovinos 110.500 cab.\n- Plácido de Castro (AC) — potencial 41; soja 6.190 ha; bovinos 327.130 cab.\n\nMaior potencial estrutural para Crucianelli segundo o IBGE (PAM 2025). Potencial estrutural não é oportunidade comprovada — cruze com os clientes do CRM.\n\n## 6. Equipamentos recomendados _[Hipótese comercial]_\n- **Piccin — Grades:** GACR-L (pequeno/médio, 40–160 cv, p. 18); GNDM (médio/grande, 108–232 cv, p. 30); GANF (P)(R) D (grande, 202–368 cv, p. 26)\n- **Crucianelli — Plantadeiras:** PLANTOR (grande, 220–310 HP, p. 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)\n\n## 7. Perfil de clientes a prospectar\n- Produtores rurais em decisão de compra; Revendas agrícolas que atendem esse público — Grandes propriedades e grupos agrícolas.\n- A Plantor exige de 220 a 310 HP (catálogo, p. 5) — perfil de grandes áreas e frotas de alta potência.\n\n## 8. Principais oportunidades identificadas\n- Pecuária: manter negociações e relacionamento (índice 49)\n- Agricultura: cenário adverso, só necessidade confirmada (índice 44)\n- _[Hipótese comercial]_ possível adiamento: A Selic esperada para o próximo ano caiu 0,25 p.p. Parte dos produtores pode adiar compras esperando crédito mais barato.\n\n## 9. Riscos e pontos de atenção\n- \"Os juros estão altos demais para financiar agora.\" — Não discutir a Selic: levantar as linhas equalizadas disponíveis para o cliente (Plano Safra/BNDES via banco ou cooperativa) e comparar com o custo de seguir com o equipamento atual. Só citar taxa depois de confirmada pelo agente financeiro.\n- \"Vou esperar os juros caírem mais.\" — Expectativa não é garantia. Perguntar quanto custa adiar (perda de rendimento, paradas, janela de plantio) e se a decisão pode ser preparada agora para fechar quando fizer sentido.\n- \"Meu equipamento ainda aguenta mais uma safra.\" — Perguntar quantas paradas teve na última safra e quanto custaram; se não há perda relevante, registrar a data prevista de renovação e retomar no momento certo.\n- \"Na seca eu resolvo com o que tenho.\" — Perguntar quanto tempo e mão de obra o trato consome hoje e qual o plano de suplementação para a próxima seca.\n- Sem dados: Soja — preço em Mato Grosso, Milho — preço em Mato Grosso, Boi gordo — indicador, Diesel S10 — preço médio de revenda MT, Fertilizante — preço de referência, Vendas internas de máquinas agrícolas, Algodão — preço em Mato Grosso, Comercialização da soja em MT (% da safra vendida).\n\n## 10. Plano de ação comercial _[Recomendação]_\n1. **Marca:** Crucianelli — Índice Crucianelli 67 × Piccin 34. Maior diferença: 1 de 1 produtos em janela de decisão de compra.\n2. **Equipamento:** PLANTOR — Categoria com a janela de calendário mais forte agora (MT: Plantio da soja). Modelo do catálogo: PLANTOR (p. 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12); escolha a opção pelo trator do cliente.\n3. **Região:** Sorriso, Nova Mutum, Sapezal.\n4. **Perfil:** Grandes propriedades e grupos agrícolas.\n5. **Ação:** Prospectar produtores para plantadeiras — janela de decisão de compra aberta. / Ligar para uma revenda de Sorriso e levantar a procura por plantadeiras Crucianelli. / Retomar a negociação mais antiga sem contato (ver CRM).\n\n## 11. Mensagens comerciais sugeridas\n**Revenda (Crucianelli PLANTOR):**\n> Bom dia! Aqui é o Johnson, da JR Agro. Com plantio da soja em MT, queria conversar sobre a Plantor da Crucianelli: modelos de 12 m, 15 m, 18 m de largura; 3 caixas centrais de 2.400 litros, cada uma para semente ou adubo. Como está a procura dos seus clientes por plantadeiras? Posso passar aí esta semana para mostrar a ficha técnica.\n\n**Produtor:**\n> Bom dia! Aqui é o Johnson, da JR Agro. Estou visitando produtores de Sorriso e trabalho com a Plantor da Crucianelli (modelos de 12 m, 15 m, 18 m de largura; 3 caixas centrais de 2.400 litros, cada uma para semente ou adubo). Quantos hectares o senhor planta na soja e na safrinha, e em quantos dias?\n\n## Anexo — indicadores, fontes e limitações _[Fato observado]_\n| Indicador | Valor | Ref. | Variação | Fonte | Status |\n|---|---|---|---|---|---|\n| Dólar comercial (venda) | 5,66 R$/US$ | 22/12/2026 | -3,8% | Banco Central do Brasil | atual |\n| Taxa Selic — meta Copom | 13,75% a.a. | 22/12/2026 | 0,00 p.p. | Banco Central do Brasil | atual |\n| IPCA acumulado em 12 meses | 4,82% | 01/11/2026 | +0,19 p.p. | IBGE, via Banco Central do Brasil | atual |\n| Índice de Commodities Brasil (IC-Br) — Agropecuária | 480,2 índice | 01/11/2026 | +6,1% | Banco Central do Brasil | atual |\n| Focus — mediana Selic fim do próximo ano | 12,75% a.a. | 18/12/2026 | 0,00 p.p. | Banco Central do Brasil | atual |\n| Focus — mediana IPCA do próximo ano | 5,38% | 18/12/2026 | +0,38 p.p. | Banco Central do Brasil | atual |\n| Soja — preço em Mato Grosso | — | — | — | Importação manual | ausente |\n| Milho — preço em Mato Grosso | — | — | — | Importação manual | ausente |\n| Boi gordo — indicador | — | — | — | Importação manual | ausente |\n| Diesel S10 — preço médio de revenda MT | — | — | — | ANP | ausente |\n| Fertilizante — preço de referência | — | — | — | Importação manual (IMEA | ausente |\n| Vendas internas de máquinas agrícolas | — | — | — | Importação manual (Abimaq / Anfavea | ausente |\n| Algodão — preço em Mato Grosso | — | — | — | Importação manual (IMEA) | ausente |\n| Plantio da soja em MT (% da área) | 75,81% da área | 23/10/2026 | — | IMEA (via Revista Cultivar, 23/10/2026) | desatualizado |\n| Comercialização da soja em MT (% da safra vendida) | — | — | — | Importação manual (IMEA | ausente |\n| Custo total de produção da soja em MT | 8.210,31 R$/ha | 01/10/2026 | — | IMEA/Senar-MT (via Revista Cultivar, 23/10/2026) | desatualizado |\n| Soja — Indicador Cepea Paranaguá | 165,56 R$/saca 60 kg | 21/12/2026 | -1,9% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Milho — Indicador Cepea (Campinas) | 65,78 R$/saca 60 kg | 21/12/2026 | -2,8% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Boi gordo — Indicador Cepea (SP) | 394,60 R$/@ | 21/12/2026 | -0,2% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Algodão em pluma — Indicador Cepea | 461,56 centavos de R$/lp | 21/12/2026 | +10,1% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n\nCatálogo técnico: 60 produtos (Piccin 58, Crucianelli 2). Dados regionais: IBGE PAM 2025, PPM 2025.\nO índice é heurístico (v. 0.3.1-experimental) e não representa probabilidade de venda nem recomendação financeira.",
+ "boletim_md": "# JR AGRO RADAR — RELATÓRIO DIÁRIO\n**Análise:** 23/12/2026 02:14 UTC · Metodologia 0.3.1-experimental (experimental)\n\n## 1. Cenário econômico e agrícola\n**MONITORAR O MERCADO ANTES DE AUMENTAR O ESFORÇO** · situação misto · confiança baixa\n_[Cálculo]_ Índice geral 45/100 (Misto / neutro); agrícola 43; pecuário 49.\n\n_[Interpretação]_ Índice geral em 45/100 (misto / neutro), confiança baixa. Pesam a favor: o índice de commodities agro do BC. Pesam contra: a inflação esperada para o próximo ano e o IPCA em 12 meses. Preço de commodity em alta melhora a perspectiva de receita, mas não equivale a dinheiro disponível para investir. Leitura do dia: misto. Isso descreve o ambiente, não é previsão de venda — a decisão de cada cliente depende da situação financeira e operacional dele.\n\n**A favor:** Índice de Commodities Brasil (IC-Br) — Agropecuária (+5,9% (01/08/2026 → 01/11/2026)).\n**Contra:** Focus — mediana IPCA do próximo ano (+0,06 p.p. (5,32% → 5,38%, 14/12/2026 → 18/12/2026)); IPCA acumulado em 12 meses (+0,60 p.p. (4,22% → 4,82%, 01/08/2026 → 01/11/2026)); Taxa Selic — meta Copom (0,00 p.p. (13,75% → 13,75%, 23/11/2026 → 23/12/2026)).\n\n## 2. Situação comercial da Piccin\n_[Cálculo]_ Índice Piccin: 34 (+0 vs. 22/12/2026) · confiança baixa.\n- A favor: Perfil de demanda (69) — Área de soja, milho, algodão, café em MT+RO+AC: 2024 → 2025: +3,8% (IBGE PAM).\n- Contra: Aderência do portfólio (0) — 0 de 53 produtos em janela de decisão de compra. Momento agrícola regional (15) — Nenhuma janela do calendário de referência para as categorias da marca neste mês.\n- Sem dado: Sazonalidade de vendas, Evidência de intenção de compra.\n- _[Hipótese comercial]_ Categoria com mais aderência agora: **Grades** — Nenhuma categoria em janela de calendário neste mês; escolhida a de maior portfólio.\n\n## 3. Situação comercial da Crucianelli\n_[Cálculo]_ Índice Crucianelli: 67 (+0 vs. 22/12/2026) · confiança baixa.\n- A favor: Aderência do portfólio (100) — 1 de 1 produtos em janela de decisão de compra. Momento agrícola regional (90) — MT: Decisão de compra de plantadeiras para o milho 2ª safra (janela de decisão de compra). Perfil de demanda (69) — Área de soja, milho, algodão em MT+RO+AC: 2024 → 2025: +3,8% (IBGE PAM).\n- Sem dado: Sazonalidade de vendas, Evidência de intenção de compra.\n- _[Hipótese comercial]_ Categoria com mais aderência agora: **Plantadeiras** — Categoria com a janela de calendário mais forte agora (MT: Plantio da soja).\n\n## 4. Índice de oportunidade por fabricante _[Cálculo]_\n| Componente | Piccin | Crucianelli |\n|---|---|---|\n| economia | 46 | 43 |\n| credito | 43 | 43 |\n| momento | 15 | 90 |\n| aderencia | 0 | 100 |\n| demanda | 69 | 69 |\n| sazonalidade | — | — |\n| crm | — | — |\n| regional (peso 0: usado na região) | — | — |\n| **Índice** | **34** | **67** |\n\nO índice descreve o ambiente para cada marca; não é intenção de compra confirmada nem probabilidade de venda.\n\n## 5. Regiões prioritárias\n- Sorriso (MT) — potencial 100; soja 550.000 ha; bovinos 100.873 cab.\n- Nova Mutum (MT) — potencial 99; soja 415.000 ha; bovinos 144.461 cab.\n- Sapezal (MT) — potencial 99; soja 393.550 ha; bovinos 161.742 cab.\n- Campo Novo do Parecis (MT) — potencial 98; soja 408.000 ha; bovinos 172.397 cab.\n- Diamantino (MT) — potencial 98; soja 405.175 ha; bovinos 121.885 cab.\n- Corumbiara (RO) — potencial 72; soja 56.895 ha; bovinos 322.000 cab.\n- Pimenteiras do Oeste (RO) — potencial 71; soja 51.726 ha; bovinos 110.500 cab.\n- Plácido de Castro (AC) — potencial 41; soja 6.190 ha; bovinos 327.130 cab.\n\nMaior potencial estrutural para Crucianelli segundo o IBGE (PAM 2025). Potencial estrutural não é oportunidade comprovada — cruze com os clientes do CRM.\n\n## 6. Equipamentos recomendados _[Hipótese comercial]_\n- **Piccin — Grades:** GACR-L (pequeno/médio, 40–160 cv, p. 18); GNDM (médio/grande, 108–232 cv, p. 30); GANF (P)(R) D (grande, 202–368 cv, p. 26)\n- **Crucianelli — Plantadeiras:** PLANTOR (grande, 220–310 HP, p. 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)\n\n## 7. Perfil de clientes a prospectar\n- Produtores rurais em decisão de compra; Revendas agrícolas que atendem esse público — Grandes propriedades e grupos agrícolas.\n- A Plantor exige de 220 a 310 HP (catálogo, p. 5) — perfil de grandes áreas e frotas de alta potência.\n\n## 8. Principais oportunidades identificadas\n- Pecuária: manter negociações e relacionamento (índice 49)\n- Agricultura: cenário adverso, só necessidade confirmada (índice 43)\n- _[Hipótese comercial]_ possível adiamento: A Selic esperada para o próximo ano caiu 0,25 p.p. Parte dos produtores pode adiar compras esperando crédito mais barato.\n\n## 9. Riscos e pontos de atenção\n- \"Os juros estão altos demais para financiar agora.\" — Não discutir a Selic: levantar as linhas equalizadas disponíveis para o cliente (Plano Safra/BNDES via banco ou cooperativa) e comparar com o custo de seguir com o equipamento atual. Só citar taxa depois de confirmada pelo agente financeiro.\n- \"Vou esperar os juros caírem mais.\" — Expectativa não é garantia. Perguntar quanto custa adiar (perda de rendimento, paradas, janela de plantio) e se a decisão pode ser preparada agora para fechar quando fizer sentido.\n- \"Meu equipamento ainda aguenta mais uma safra.\" — Perguntar quantas paradas teve na última safra e quanto custaram; se não há perda relevante, registrar a data prevista de renovação e retomar no momento certo.\n- \"Na seca eu resolvo com o que tenho.\" — Perguntar quanto tempo e mão de obra o trato consome hoje e qual o plano de suplementação para a próxima seca.\n- Sem dados: Soja — preço em Mato Grosso, Milho — preço em Mato Grosso, Boi gordo — indicador, Diesel S10 — preço médio de revenda MT, Fertilizante — preço de referência, Vendas internas de máquinas agrícolas, Algodão — preço em Mato Grosso, Comercialização da soja em MT (% da safra vendida).\n\n## 10. Plano de ação comercial _[Recomendação]_\n1. **Marca:** Crucianelli — Índice Crucianelli 67 × Piccin 34. Maior diferença: 1 de 1 produtos em janela de decisão de compra.\n2. **Equipamento:** PLANTOR — Categoria com a janela de calendário mais forte agora (MT: Plantio da soja). Modelo do catálogo: PLANTOR (p. 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12); escolha a opção pelo trator do cliente.\n3. **Região:** Sorriso, Nova Mutum, Sapezal.\n4. **Perfil:** Grandes propriedades e grupos agrícolas.\n5. **Ação:** Prospectar produtores para plantadeiras — janela de decisão de compra aberta. / Ligar para uma revenda de Sorriso e levantar a procura por plantadeiras Crucianelli. / Retomar a negociação mais antiga sem contato (ver CRM).\n\n## 11. Mensagens comerciais sugeridas\n**Revenda (Crucianelli PLANTOR):**\n> Bom dia! Aqui é o Johnson, da JR Agro. Com plantio da soja em MT, queria conversar sobre a Plantor da Crucianelli: modelos de 12 m, 15 m, 18 m de largura; 3 caixas centrais de 2.400 litros, cada uma para semente ou adubo. Como está a procura dos seus clientes por plantadeiras? Posso passar aí esta semana para mostrar a ficha técnica.\n\n**Produtor:**\n> Bom dia! Aqui é o Johnson, da JR Agro. Estou visitando produtores de Sorriso e trabalho com a Plantor da Crucianelli (modelos de 12 m, 15 m, 18 m de largura; 3 caixas centrais de 2.400 litros, cada uma para semente ou adubo). Quantos hectares o senhor planta na soja e na safrinha, e em quantos dias?\n\n## Anexo — indicadores, fontes e limitações _[Fato observado]_\n| Indicador | Valor | Ref. | Variação | Fonte | Status |\n|---|---|---|---|---|---|\n| Dólar comercial (venda) | 5,66 R$/US$ | 22/12/2026 | -3,8% | Banco Central do Brasil | atual |\n| Taxa Selic — meta Copom | 13,75% a.a. | 23/12/2026 | 0,00 p.p. | Banco Central do Brasil | atual |\n| IPCA acumulado em 12 meses | 4,82% | 01/11/2026 | +0,19 p.p. | IBGE, via Banco Central do Brasil | atual |\n| Índice de Commodities Brasil (IC-Br) — Agropecuária | 480,2 índice | 01/11/2026 | +6,1% | Banco Central do Brasil | atual |\n| Focus — mediana Selic fim do próximo ano | 12,75% a.a. | 18/12/2026 | 0,00 p.p. | Banco Central do Brasil | atual |\n| Focus — mediana IPCA do próximo ano | 5,38% | 18/12/2026 | +0,38 p.p. | Banco Central do Brasil | atual |\n| Soja — preço em Mato Grosso | — | — | — | Importação manual | ausente |\n| Milho — preço em Mato Grosso | — | — | — | Importação manual | ausente |\n| Boi gordo — indicador | — | — | — | Importação manual | ausente |\n| Diesel S10 — preço médio de revenda MT | — | — | — | ANP | ausente |\n| Fertilizante — preço de referência | — | — | — | Importação manual (IMEA | ausente |\n| Vendas internas de máquinas agrícolas | — | — | — | Importação manual (Abimaq / Anfavea | ausente |\n| Algodão — preço em Mato Grosso | — | — | — | Importação manual (IMEA) | ausente |\n| Plantio da soja em MT (% da área) | 75,81% da área | 23/10/2026 | — | IMEA (via Revista Cultivar, 23/10/2026) | desatualizado |\n| Comercialização da soja em MT (% da safra vendida) | — | — | — | Importação manual (IMEA | ausente |\n| Custo total de produção da soja em MT | 8.210,31 R$/ha | 01/10/2026 | — | IMEA/Senar-MT (via Revista Cultivar, 23/10/2026) | desatualizado |\n| Soja — Indicador Cepea Paranaguá | 163,05 R$/saca 60 kg | 22/12/2026 | -3,3% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Milho — Indicador Cepea (Campinas) | 65,87 R$/saca 60 kg | 22/12/2026 | -2,7% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Boi gordo — Indicador Cepea (SP) | 394,00 R$/@ | 22/12/2026 | -0,4% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n| Algodão em pluma — Indicador Cepea | 461,56 centavos de R$/lp | 22/12/2026 | +10,1% | Cepea/Esalq-USP (CC BY-NC 4.0) | atual |\n\nCatálogo técnico: 60 produtos (Piccin 58, Crucianelli 2). Dados regionais: IBGE PAM 2025, PPM 2025.\nO índice é heurístico (v. 0.3.1-experimental) e não representa probabilidade de venda nem recomendação financeira.",
  "catalogo_alterado": false,
  "saude": {
-  "ultima_execucao": "2026-12-22T17:15:34.867Z",
+  "ultima_execucao": "2026-12-23T02:14:57.782Z",
   "ultima_execucao_ok": true,
   "modo": "coleta",
   "coletas": [
    {
     "id": "usd_brl",
     "ok": true,
-    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=11/12/2026&dataFinal=22/12/2026",
-    "verificado_em": "2026-12-22T17:15:29.091Z",
-    "recebidas": 8,
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=12/12/2026&dataFinal=23/12/2026",
+    "verificado_em": "2026-12-23T02:14:52.579Z",
+    "recebidas": 7,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 1,
+    "novas": 0,
     "alteradas": 0,
     "total": 1291,
     "ultima_ref": "2026-12-22"
@@ -5423,21 +5439,21 @@
    {
     "id": "selic_meta",
     "ok": true,
-    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=12/12/2026&dataFinal=22/12/2026",
-    "verificado_em": "2026-12-22T17:15:29.660Z",
-    "recebidas": 11,
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=12/12/2026&dataFinal=23/12/2026",
+    "verificado_em": "2026-12-23T02:14:53.156Z",
+    "recebidas": 12,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 0,
+    "novas": 1,
     "alteradas": 0,
-    "total": 3341,
-    "ultima_ref": "2026-12-22"
+    "total": 3342,
+    "ultima_ref": "2026-12-23"
    },
    {
     "id": "ipca_12m",
     "ok": true,
-    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=22/10/2026&dataFinal=22/12/2026",
-    "verificado_em": "2026-12-22T17:15:30.226Z",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=22/10/2026&dataFinal=23/12/2026",
+    "verificado_em": "2026-12-23T02:14:53.747Z",
     "recebidas": 2,
     "rejeitadas": 0,
     "suspeitas": [],
@@ -5449,8 +5465,8 @@
    {
     "id": "icbr_agro",
     "ok": true,
-    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27575/dados?formato=json&dataInicial=22/10/2026&dataFinal=22/12/2026",
-    "verificado_em": "2026-12-22T17:15:30.771Z",
+    "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.27575/dados?formato=json&dataInicial=22/10/2026&dataFinal=23/12/2026",
+    "verificado_em": "2026-12-23T02:14:54.428Z",
     "recebidas": 2,
     "rejeitadas": 0,
     "suspeitas": [],
@@ -5463,7 +5479,7 @@
     "id": "focus_selic_prox_ano",
     "ok": true,
     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'Selic'%20and%20DataReferencia%20eq%20'2027'%20and%20Data%20ge%20'2026-12-18'&$orderby=Data%20desc&$top=2000&$format=json&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CbaseCalculo",
-    "verificado_em": "2026-12-22T17:15:31.483Z",
+    "verificado_em": "2026-12-23T02:14:55.095Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
@@ -5476,7 +5492,7 @@
     "id": "focus_ipca_prox_ano",
     "ok": true,
     "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?$filter=Indicador%20eq%20'IPCA'%20and%20DataReferencia%20eq%20'2027'%20and%20Data%20ge%20'2026-12-18'&$orderby=Data%20desc&$top=2000&$format=json&$select=Indicador%2CData%2CDataReferencia%2CMediana%2CbaseCalculo",
-    "verificado_em": "2026-12-22T17:15:32.078Z",
+    "verificado_em": "2026-12-23T02:14:55.279Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
@@ -5489,53 +5505,53 @@
     "id": "soja_cepea",
     "ok": true,
     "url": "https://www.cepea.org.br/br/widgetproduto.js.php?output=html&id_indicador%5B%5D=92&id_indicador%5B%5D=77&id_indicador%5B%5D=2&id_indicador%5B%5D=54",
-    "verificado_em": "2026-12-22T17:15:34.818Z",
+    "verificado_em": "2026-12-23T02:14:57.708Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 0,
+    "novas": 1,
     "alteradas": 0,
-    "total": 49,
-    "ultima_ref": "2026-12-21"
+    "total": 50,
+    "ultima_ref": "2026-12-22"
    },
    {
     "id": "milho_cepea",
     "ok": true,
     "url": "https://www.cepea.org.br/br/widgetproduto.js.php?output=html&id_indicador%5B%5D=92&id_indicador%5B%5D=77&id_indicador%5B%5D=2&id_indicador%5B%5D=54",
-    "verificado_em": "2026-12-22T17:15:34.818Z",
+    "verificado_em": "2026-12-23T02:14:57.708Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 0,
+    "novas": 1,
     "alteradas": 0,
-    "total": 49,
-    "ultima_ref": "2026-12-21"
+    "total": 50,
+    "ultima_ref": "2026-12-22"
    },
    {
     "id": "boi_cepea",
     "ok": true,
     "url": "https://www.cepea.org.br/br/widgetproduto.js.php?output=html&id_indicador%5B%5D=92&id_indicador%5B%5D=77&id_indicador%5B%5D=2&id_indicador%5B%5D=54",
-    "verificado_em": "2026-12-22T17:15:34.818Z",
+    "verificado_em": "2026-12-23T02:14:57.709Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 0,
+    "novas": 1,
     "alteradas": 0,
-    "total": 48,
-    "ultima_ref": "2026-12-21"
+    "total": 49,
+    "ultima_ref": "2026-12-22"
    },
    {
     "id": "algodao_cepea",
     "ok": true,
     "url": "https://www.cepea.org.br/br/widgetproduto.js.php?output=html&id_indicador%5B%5D=92&id_indicador%5B%5D=77&id_indicador%5B%5D=2&id_indicador%5B%5D=54",
-    "verificado_em": "2026-12-22T17:15:34.819Z",
+    "verificado_em": "2026-12-23T02:14:57.710Z",
     "recebidas": 1,
     "rejeitadas": 0,
     "suspeitas": [],
-    "novas": 0,
+    "novas": 1,
     "alteradas": 0,
-    "total": 36,
-    "ultima_ref": "2026-12-21"
+    "total": 37,
+    "ultima_ref": "2026-12-22"
    },
    {
     "id": "imea_plantio_soja",
